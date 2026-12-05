@@ -1102,3 +1102,23 @@ a:focus {
     color: #222222;
 }
 
+
+
+/**********************************/
+/*********** Custom CSS ***********/
+/**********************************/
+.service .srv-col .leo-photo {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #FF6F61;
+    margin-bottom: 15px;
+}
+
+/* 모바일: 헤더 사진이 이름과 겹치지 않도록 숨김 (소개 섹션에 사진이 있음) */
+@media (max-width: 767.98px) {
+    .header .content-inner {
+        background-image: none;
+    }
+}
