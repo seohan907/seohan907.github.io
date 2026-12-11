@@ -1122,3 +1122,103 @@ a:focus {
         background-image: none;
     }
 }
+
+/* 레오박스 쇼츠 (세로 영상) */
+.service .leobox-video {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.service .leobox-video h3 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.service .leobox-video h3 i {
+    color: #FF6F61;
+    margin-right: 8px;
+}
+
+.service .leobox-video .video-frame {
+    position: relative;
+    width: 100%;
+    max-width: 315px;
+    aspect-ratio: 9 / 16;
+    margin: 0 auto 10px auto;
+    background: #222222;
+}
+
+.service .leobox-video iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* 모임 참가 후기 */
+.review .review-source {
+    font-size: 14px;
+    color: #999999;
+    margin-top: -15px;
+    margin-bottom: 20px;
+}
+
+.review .review-img img {
+    border-radius: 50%;
+    border: 3px solid #FF6F61;
+}
+
+/* 레오박스 방명록 갤러리 */
+.review .guestbook {
+    margin-top: 40px;
+}
+
+.review .guestbook h3 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.review .guestbook h3 i {
+    color: #FF6F61;
+    margin-right: 8px;
+}
+
+.review .guestbook-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.review .guestbook-grid a {
+    display: block;
+    color: #222222;
+    text-align: center;
+    font-size: 13px;
+}
+
+.review .guestbook-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: top;
+    border: 3px solid #F6D155;
+    margin-bottom: 5px;
+    transition: .3s;
+}
+
+.review .guestbook-grid a:hover img {
+    border-color: #FF6F61;
+    opacity: .8;
+}
+
+@media (max-width: 767.98px) {
+    .review .guestbook-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
