@@ -1,0 +1,6 @@
+# Claude 앱이 저장한 캡처·과제 파일 (사이트에 올리지 않음)
+Claude outputs/
+
+# 운영체제가 만드는 파일
+Thumbs.db
+.DS_Store
